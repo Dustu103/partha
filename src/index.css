@@ -1,0 +1,49 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        @apply font-sans text-slate-600 bg-slate-50 antialiased leading-relaxed;
+    }
+    h1, h2, h3, h4, h5, h6 {
+        font-family: "Raleway", "Poppins", sans-serif;
+        @apply text-slate-800 tracking-tight;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center px-8 py-3 bg-[#34b7a7] text-white rounded-full font-semibold tracking-wide hover:bg-[#2a9d8f] transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed;
+    }
+    
+    .btn-outline {
+        @apply inline-flex items-center justify-center px-8 py-3 border-2 border-[#34b7a7] text-[#34b7a7] bg-transparent rounded-full font-semibold tracking-wide hover:bg-[#34b7a7] hover:text-white transition-colors;
+    }
+
+    .card {
+        @apply bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden hover:border-[#34b7a7]/30 transition-colors;
+    }
+
+    /* Standard Section Title */
+    .section-title {
+        @apply text-center mb-16;
+    }
+    
+    .section-title h2 {
+        @apply text-3xl md:text-4xl font-bold uppercase relative inline-block pb-4 mb-4;
+    }
+    
+    .section-title h2::after {
+        content: '';
+        @apply absolute left-1/2 -translate-x-1/2 bottom-0 h-1 w-16 bg-[#34b7a7];
+    }
+    
+    .container {
+        @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+    }
+}
